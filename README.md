@@ -161,11 +161,8 @@ Learning Outcomes
 
 Demo Video
 
-A short demonstration video of the attack and defense flow is available on LinkedIn.
+A short demonstration video of the attack and defense flow is available on https://drive.google.com/file/d/16tfOjWdmpt3S3lAjUAYNvV3BLMX8w0pr/view?usp=drive_link .
 The full recorded walkthrough is available for academic purposes upon request.
 
 ⸻
-	•	أو أعملها PDF Report
-	•	أو أظبطها حسب Rubric الجامعة
-
-قولي وأنا أجهزها فورًا.
+	
